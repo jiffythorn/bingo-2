@@ -53,7 +53,7 @@ requests fail if the committed ZIP is stale.
 | `bingo-2.css` | Game-specific styles |
 | `style.css` | Shared base styles (nav, buttons, page shell) |
 | `terms.html` | Points-only notice and terms |
-| `BINGO-2-ECONOMY.md` | Design notes on the points economy and why nothing has cash value |
+| `BINGO-ECONOMY.md` | Design notes on the points economy and why nothing has cash value |
 | `tests/` | JSDOM suites, run with `npm test` |
 | `scripts/build-zip.py` | Rebuilds `downloads/bingo-2.zip` deterministically |
 | `.github/workflows/ci.yml` | Tests plus reproducible ZIP refresh on push |

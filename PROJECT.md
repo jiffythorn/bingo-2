@@ -234,7 +234,7 @@ sources changed.
 
 | Task | Why |
 | --- | --- |
-| Server-side ledger + leaderboard (see `BINGO-2-ECONOMY.md` section 6.3) | Makes standings meaningful and portable without shareable codes |
+| Server-side ledger + leaderboard (see `BINGO-ECONOMY.md` section 6.3) | Makes standings meaningful and portable without shareable codes |
 | Accounts / optional sign-in | Ties a record to a person instead of a browser |
 | Server-authoritative rooms or a signed round receipt | Removes host trust and client-side point edits |
 | Gift-code issuance/rotation tooling and abuse limits | Makes the promo path operable |
