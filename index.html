@@ -3844,6 +3844,11 @@
     if (e.key === 'Escape') {
       if (!roomModal.hidden) closeRoomModal();
       else if (chatOpen) closeChat();
+      // The panel's own button is the way out of it, so Escape presses that.
+      else if (overlay.classList.contains('show') && !startBtn.disabled) {
+        e.preventDefault();
+        startBtn.click();
+      }
       return;
     }
     if (typing) return;

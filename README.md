@@ -45,6 +45,13 @@ fake PeerJS broker. See `tests/README.md`. GitHub Actions runs the same suites o
 push and refreshes `downloads/bingo-2.zip` when the page or docs change; pull
 requests fail if the committed ZIP is stale.
 
+## Game Hub copy
+
+The Game Hub site ships this game at `../games/bingo-2.html`. That page is
+**generated** from this folder by `../scripts/build_bingo2.py` (site nav, shared
+stylesheet links and the download path are rewritten), so fixes belong here —
+editing the site copy directly will be overwritten on the next build.
+
 ## Files
 
 | File | Purpose |
